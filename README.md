@@ -18,6 +18,7 @@ determinístico — rodando com um LLM (Large Language Model) real.
 accounting-agent/
 ├── pyproject.toml
 ├── README.md                 ← este arquivo
+├── EVIDENCIAS.md              evidências de execução (Operações A, B e C)
 ├── .env.example               modelo das variáveis de ambiente (sem segredo)
 ├── src/accounting_agent/
 │   ├── llm/
@@ -80,8 +81,10 @@ python3 -c "from accounting_agent.tools.plano_contas import consultar_plano_de_c
 6. **Entrega o lançamento** em partidas dobradas, com débito, crédito, valor, histórico e justificativa.
 7. **Valida com código determinístico**: contas existem no plano, débito = crédito.
 
-Relatório completo do desafio, com evidências de execução, na vault do
-curso (`Relatório - Desafio do Ciclo 1 (AccountingAgent 0.4).md`).
+Evidências de execução das três operações do desafio (A, obrigatória, e
+B/C, opcionais) em [EVIDENCIAS.md](EVIDENCIAS.md). Relatório completo do
+desafio, com o roteiro de 7 seções pedido pelo curso, na vault
+(`Relatório - Desafio do Ciclo 1 (AccountingAgent 0.4).md`).
 
 ## Licença
 
