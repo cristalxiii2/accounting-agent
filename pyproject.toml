@@ -1,0 +1,14 @@
+[project]
+name = "accounting-agent"
+version = "0.2.0"
+description = "Agente contabil do curso Engenharia de Agentes em Producao (I2A2 Brasil)"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.5",
+    "langchain-groq>=1.2",
+    "python-dotenv>=1.0",
+    "pydantic>=2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

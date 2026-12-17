@@ -2,4 +2,4 @@
 .venv/
 __pycache__/
 *.pyc
-aula02_02_agent_loop_demo.py
+*.egg-info/
